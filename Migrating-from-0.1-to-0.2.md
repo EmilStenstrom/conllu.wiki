@@ -2,7 +2,7 @@ I don't like breaking backwards compatibility, but to be able to add new feature
 
 # Slimmer public API
 
-Previously __init__.py included a lot of public methods. Some of these have been moved:
+Previously __init__.py included a lot of public methods. Some of these have NOT moved:
 
 ```diff
 from conllu import parse
