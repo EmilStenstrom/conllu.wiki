@@ -1,6 +1,6 @@
 I don't like breaking backwards compatibility, but to be able to add new features I felt I had to. This means that updating from 0.1 to 1.0 *might* require code changes. 
 
-* [Slimmer public API](#slimmer-publi-api)
+* [Slimmer public API](#slimmer-public-api)
 * [Returning TokenLists and TokenTrees instead of lists](#returning-tokenlists-and-tokentrees-instead-of-lists)
 * [Parsing of ID:s now include ranges and decimals](#parsing-of-ids-now-include-ranges-and-decimals)
 
