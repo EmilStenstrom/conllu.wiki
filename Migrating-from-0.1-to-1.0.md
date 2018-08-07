@@ -2,7 +2,7 @@ I don't like breaking backwards compatibility, but to be able to add new feature
 
 * [Slimmer public API](#slimmer-publi-api)
 * [Returning TokenLists and TokenTrees instead of lists](#returning-tokenlists-and-tokentrees-instead-of-lists)
-* [Parsing of ID:s now include ranges and decimals](#parsing-of-id-s-now-include-ranges-and-decimals)
+* [Parsing of ID:s now include ranges and decimals](#parsing-of-ids-now-include-ranges-and-decimals)
 
 # Slimmer public API
 
