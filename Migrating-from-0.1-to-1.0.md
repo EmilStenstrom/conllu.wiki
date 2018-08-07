@@ -1,5 +1,9 @@
 I don't like breaking backwards compatibility, but to be able to add new features I felt I had to. This means that updating from 0.1 to 1.0 *might* require code changes. 
 
+* [Slimmer public API](#slimmer-publi-api)
+* [Returning TokenLists and TokenTrees instead of lists](#returning-tokenlists-and-tokentrees-instead-of-lists)
+* [Parsing of ID:s now include ranges and decimals](#parsing-of-id-s-now-include-ranges-and-decimals)
+
 # Slimmer public API
 
 Previously __init__.py included a lot of public methods. Some of these have NOT moved:
@@ -48,3 +52,15 @@ root = sentences[0]
 +print(root.token, root.children)
 ```
 When switching from `TreeNode` to `TokenTree` I've also changed `data` to instead be `token`. So you have to change all places where you access `.data` to access `.token` instead.
+
+# Parsing of ID:s now include ranges and decimals
+
+Previously only ID:s in the form of positive integers where recognized. Now conllu has support for ranges ("1-3") and decimals ("3.1") too. If your code relied on those numbers being returned as `None`, you need to change that to say `isinstance(value, int)` instead..
+
+```diff
+"1" -> 1
+-"1-3" -> None
++"1-3" -> (1, "-", 3)
+-"3.1" -> None
++"3.1" -> (3, ".", 1)
+```
